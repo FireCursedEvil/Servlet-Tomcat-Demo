@@ -1,0 +1,13 @@
+# compiled java files
+*.class
+
+# logs
+logs/
+
+# Tomcat temp files
+temp/
+work/
+
+# OS files
+Thumbs.db
+.DS_Store
